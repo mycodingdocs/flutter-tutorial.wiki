@@ -43,7 +43,7 @@ This is a free guide to help developers get started with flutter which is an ope
 
 Note : By this stage your should have a "workspace" folder on your desktop which contains "android-studio" & "flutter" named folders. Now proceed to step 3
 
-## step 3 : Install Android Studio in Linux (Ubuntu)
+## step 3 : Install Android Studio in Linux
 
 Open Terminal, run command :
 ```
@@ -175,7 +175,7 @@ sudo apt-get install lib32stdc++6
 ## step 8 : Install Visual Studio Code (Optional)
 
 Get Visual Studio Code Editor - Optional - [Download Visual Studio Code](https://code.visualstudio.com/)
-* Get the \. deb file for Ubuntu. Double Click on it and install via Ubuntu Software Center
+* Install VS Code
 * Install VS Code Extensions 
     * Flutter
     * Dart => this will automatically be installed with flutter extension
@@ -217,8 +217,6 @@ Error 1 : KVM is required to run this AVD
 * run command :
 ```
 sudo apt-get install qemu-kvm
- or 
-sudo apt-get install qemu-kvm libvirt-bin ubuntu-vm-builder bridge-utils ia32-libs-multiarch
 ```
 * Restart your machine
 
